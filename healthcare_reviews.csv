@@ -1,0 +1,151 @@
+review,sentiment
+"The doctors were extremely professional and caring throughout my stay.",positive
+"Excellent treatment and the nursing staff was very supportive.",positive
+"I recovered faster than expected thanks to the wonderful medical team.",positive
+"The hospital was clean, hygienic, and the food was surprisingly good.",positive
+"My surgeon explained every step clearly; I felt safe and well cared for.",positive
+"Outstanding care from the emergency department; they saved my life.",positive
+"The physiotherapy sessions were very effective and the staff was friendly.",positive
+"Best hospital experience I have ever had. Highly recommend this facility.",positive
+"Nurses responded quickly to every call and were incredibly compassionate.",positive
+"The paediatrician was gentle with my child and put our family at ease.",positive
+"Appointment scheduling was smooth and wait times were minimal.",positive
+"Very thorough diagnosis; the doctor left no stone unturned.",positive
+"The pharmacy staff were helpful in explaining my medication dosage.",positive
+"Discharge process was well organised and the follow-up care was excellent.",positive
+"Radiology team was professional and quick; results came same day.",positive
+"I felt genuinely heard by the consultant during my consultation.",positive
+"The ICU nurses worked tirelessly and kept my family informed every hour.",positive
+"Great experience overall; the facility is modern and well-equipped.",positive
+"The specialist took time to answer all my questions thoroughly.",positive
+"Highly satisfied with the post-operative care and pain management.",positive
+"Clean environment, respectful staff, and efficient service.",positive
+"The doctors collaborated well; interdisciplinary care was impressive.",positive
+"My diabetes management plan from this clinic has transformed my health.",positive
+"Lab results were accurate and delivered promptly.",positive
+"The dietitian provided a personalised nutrition plan that actually works.",positive
+"Rehabilitation programme after my knee surgery was top-notch.",positive
+"The mental health counsellor was empathetic and non-judgmental.",positive
+"Appointment reminders via SMS were very convenient.",positive
+"Cardiac team handled my stent procedure with great skill and care.",positive
+"Staff treated every patient with dignity regardless of background.",positive
+"The neonatal unit staff were angels during the toughest days of our lives.",positive
+"My oncologist was honest, compassionate, and incredibly knowledgeable.",positive
+"The wound-care nurse was meticulous and my incision healed perfectly.",positive
+"Reception staff greeted us warmly and directed us with clear instructions.",positive
+"The hospital app made tracking my appointments effortless.",positive
+"Anesthesia team kept me completely comfortable during the procedure.",positive
+"The dietitian and physiotherapist worked in tandem – brilliant teamwork.",positive
+"Painkillers were prescribed correctly and side-effects were minimal.",positive
+"Friendly and bilingual staff made my elderly parent feel comfortable.",positive
+"Child-friendly environment in the paediatric ward; kids felt safe.",positive
+"The cardiologist's explanation of my ECG results was crystal clear.",positive
+"Nurses maintained strict infection-control protocols throughout.",positive
+"Emergency response time was incredibly fast; true professionals.",positive
+"The counselling service helped me cope with my diagnosis positively.",positive
+"Very impressed by the hospital's commitment to patient education.",positive
+"Telemedicine consultation was convenient and equally effective.",positive
+"My allergy history was carefully noted before any medication was given.",positive
+"The surgeon's skill is evident; minimal scarring after the operation.",positive
+"Smooth admission process; paperwork was handled efficiently.",positive
+"Would absolutely return and recommend to friends and family.",positive
+"Waited over four hours in the emergency room without any update.",negative
+"The nurses were rude and dismissive of my concerns.",negative
+"My discharge papers had errors and nobody corrected them despite repeated requests.",negative
+"Billing department overcharged me and the dispute process was a nightmare.",negative
+"The room was dirty and the bed linen was not changed for three days.",negative
+"Doctor spent less than two minutes with me and barely listened.",negative
+"No wheelchair available when my elderly mother was discharged.",negative
+"Medication was administered at the wrong time multiple times.",negative
+"The cafeteria food was cold, tasteless, and unhealthy.",negative
+"Air conditioning in the ward was broken and nobody bothered to fix it.",negative
+"I had to repeat my medical history to every single department separately.",negative
+"The lab lost my blood sample and I had to give it again.",negative
+"Long queues at the pharmacy and staff seemed disorganised.",negative
+"My surgery was postponed three times without a proper explanation.",negative
+"Parking facilities are grossly inadequate and extremely expensive.",negative
+"Communication between departments was terrible; I fell through the cracks.",negative
+"Nurses call-bell was ignored for over 40 minutes during the night.",negative
+"No interpreter available even though I had requested one in advance.",negative
+"The consultant was condescending and did not respect my opinion.",negative
+"Discharge was rushed without proper instructions for home care.",negative
+"I was left on a trolley in the corridor for six hours.",negative
+"My allergies were not flagged and I was given a medication I reacted to.",negative
+"The X-ray report was delayed by four days causing unnecessary anxiety.",negative
+"Night shift nurses were inattentive and I had to manage pain alone.",negative
+"Hospital acquired a secondary infection due to poor hygiene protocols.",negative
+"Follow-up appointment cancelled last minute via a generic automated message.",negative
+"Administration staff provided incorrect insurance information.",negative
+"The mental health unit felt understaffed and patients were neglected.",negative
+"Post-surgery physiotherapy was completely inadequate.",negative
+"Billing was completely opaque; hidden charges appeared without explanation.",negative
+"Doctor prescribed medication without explaining potential side effects.",negative
+"The ward was overcrowded and privacy was non-existent.",negative
+"My specialist referral was lost and I waited two extra months.",negative
+"No paediatric specialist available during the night shift.",negative
+"The IV drip was not monitored; the site was swollen for hours.",negative
+"The hospital website appointment system kept crashing.",negative
+"MRI machine was out of service for an entire week.",negative
+"Staff refused to address my pain complaints; told me to tough it out.",negative
+"No follow-up call after a major surgical procedure.",negative
+"The discharge lounge was chaotic and my taxi was never arranged.",negative
+"Night nurse did not check on patients for almost three hours.",negative
+"My personal belongings went missing from the bedside locker.",negative
+"The physiotherapy team cancelled sessions without prior notice.",negative
+"Doctor's handwriting on the prescription was illegible leading to errors.",negative
+"Patient rights were not explained at any point during my stay.",negative
+"I was charged for consultations that never happened.",negative
+"The hospital room smelled strongly of disinfectant mixed with urine.",negative
+"No empathy from staff when I received a serious diagnosis.",negative
+"Emergency triage nurse was dismissive about my chest pain symptoms.",negative
+"Patient feedback forms are collected but clearly never acted upon.",negative
+"The hospital is centrally located and easy to reach by public transport.",neutral
+"Waiting times are average; nothing exceptional but not terrible either.",neutral
+"The ward was adequately staffed during my three-day stay.",neutral
+"Received standard post-operative care as expected for this procedure.",neutral
+"The cafeteria offers a reasonable variety of meals at moderate prices.",neutral
+"Visiting hours are the same as most other hospitals in the city.",neutral
+"The consultation was brief but covered the main points of my condition.",neutral
+"The facility is older but functional; equipment appeared serviceable.",neutral
+"Nursing staff were professional though not particularly warm.",neutral
+"My appointment ran about 20 minutes late, which is fairly common.",neutral
+"The discharge paperwork was standard and took about half an hour.",neutral
+"Lab results came back within the timeframe they initially specified.",neutral
+"The hospital uses an electronic records system like most modern facilities.",neutral
+"Car parking is available on-site at the standard hourly rate.",neutral
+"The ward had shared bathrooms which is typical for this type of facility.",neutral
+"My GP referral was processed within the normal waiting period.",neutral
+"The physiotherapy exercises given were routine for my type of injury.",neutral
+"The surgeon was professional and the procedure went as planned.",neutral
+"Medication was dispensed accurately though I waited the usual time.",neutral
+"The hospital's visiting policy is straightforward and clearly displayed.",neutral
+"The admission process involved the usual identification and insurance checks.",neutral
+"The specialist confirmed the diagnosis my GP had already suspected.",neutral
+"Recovery from the procedure is progressing at the expected rate.",neutral
+"The ward temperature was a bit cool but I was provided extra blankets on request.",neutral
+"Communication was adequate though there is room for improvement.",neutral
+"The nurse gave standard post-discharge instructions verbally and in writing.",neutral
+"The hospital accepts all major insurance providers as listed on their website.",neutral
+"I was informed of the risks before signing the consent form.",neutral
+"The building is undergoing renovation; some inconvenience from noise.",neutral
+"The telemedicine option was available but I chose to attend in person.",neutral
+"Blood pressure monitoring was done at regular intervals as per protocol.",neutral
+"The specialist's waiting room had several other patients ahead of me.",neutral
+"My treatment plan follows the standard national clinical guidelines.",neutral
+"I received a standard patient information booklet at admission.",neutral
+"The hospital's accreditation certificates were displayed in the lobby.",neutral
+"Nurse handover between shifts followed the standard protocol.",neutral
+"The imaging department operates Monday to Friday during regular hours.",neutral
+"Patient meals are timed according to the hospital's standard schedule.",neutral
+"The pharmacy is located on the ground floor near the main exit.",neutral
+"My case was handled by a team of three doctors, which is typical here.",neutral
+"The hospital has a standard no-smoking policy across all its premises.",neutral
+"Follow-up appointment was scheduled for the usual four-week interval.",neutral
+"The medical report I requested was ready within the standard five working days.",neutral
+"The hospital chaplain visited the ward once during my stay.",neutral
+"The diagnostic equipment appeared to be in regular working condition.",neutral
+"Insurance pre-authorisation was required as per standard procedure.",neutral
+"The anaesthesiologist met me briefly before the procedure, as is routine.",neutral
+"Discharge summary was sent to my GP in the usual electronic format.",neutral
+"The outpatient clinic runs on a first-come first-served basis.",neutral
+"My wristband was checked before every procedure, in line with protocol.",neutral
